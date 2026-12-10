@@ -1,0 +1,9 @@
+{
+  "winner": "Random forest",
+  "train_rows": 22656,
+  "validation_rows": 5856,
+  "test_rows": 5856,
+  "peak_threshold": 80.03,
+  "peak_MAE": 17.24855449118128,
+  "peak_baseline_MAE": 20.385175202156333
+}
